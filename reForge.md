@@ -9,7 +9,7 @@ The extension runs on [reForge](https://github.com/Panchovix/stable-diffusion-we
 | P-JiT checkpoint | `pjit_21k_int8_convrot` or `pjit_21k_bf16` | `models/Stable-diffusion` |
 | Qwen3.5 **4B** text encoder | `qwen3.5_4b_int8_convrot` or `qwen3.5_4b_bf16` | `models/text_encoders` |
 
-With **Text Encoder** on **Automatic**, reForge looks for `qwen3.5_4b_int8_convrot`. If yours is another one, choose it in that list. There is no VAE to choose. Only the INT8 files have been run on a GPU.
+With **Text Encoder** on **Automatic**, reForge looks for `qwen3.5_4b_int8_convrot`. If yours is another one, choose it in that list. There is no VAE to choose. Both the INT8 and the BF16 files have been run on it.
 
 | Sampler | Schedule type | Steps | CFG |
 | :--- | :--- | :--- | :--- |
