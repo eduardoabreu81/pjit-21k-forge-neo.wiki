@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/pjit-21k-forge-neo/releases).
 
+## v0.3.0 - Runs On reForge
+
+- **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6): text to image, img2img, Hires. fix, batches and the Linum noise setting. No reForge file is changed
+- **The P-JiT schedule on reForge** - the extension adds **P-JiT** to its **Schedule type** list
+- **Forge Neo unchanged** - the same pictures as v0.2.0, pixel for pixel
+
 ## v0.2.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **P-JiT 21K** and shows in Forge's **Preset Editor**, where you can change it or save your own variants

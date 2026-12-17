@@ -4,4 +4,5 @@ Welcome to the P-JiT 21K for Forge Neo wiki. Installation and usage are in the [
 
 ## Pages
 
+- [P-JiT 21K on reForge](reForge) - setup, an example and how it compares with Forge Neo
 - [Changelog](Changelog) - what each version brought
